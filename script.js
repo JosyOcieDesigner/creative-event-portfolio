@@ -3,7 +3,7 @@ const BASE = "/creative-event-portfolio/";
 const videos = [
   {
     id:"p5H_neI8nSA",
-    title:"Creative Event",
+    title:"Kemendikbudristek Virtual Event",
     category:"Creative Direction • Event Experience",
     thumbnail:"project-01.png",
     hidePlay:true
@@ -11,7 +11,7 @@ const videos = [
 
   {
     id:"7Mjo9ZoQKdk",
-    title:"Project 02",
+    title:"JAFRA Virtual Event",
     category:"Event Experience",
     thumbnail:"project-02.png",
     hidePlay:true
@@ -19,7 +19,7 @@ const videos = [
 
   {
     id:"78YeVpyMJgE",
-    title:"Project 03",
+    title:"Mandiri Utama Finance Midyear Meeting 2023",
     category:"Brand Activation",
     thumbnail:"project-03.png",
     hidePlay:true
@@ -27,7 +27,7 @@ const videos = [
 
   {
     id:"o-jr_uCeVGc",
-    title:"Project 04",
+    title:"Reuni Akbar FISIP UI 55 Tahun",
     category:"Live Event",
     thumbnail:"project-04.png",
     hidePlay:true
@@ -35,7 +35,7 @@ const videos = [
 
   {
     id:"SZuYLtXobTw",
-    title:"Project 05",
+    title:"Ferrari Owners Club Indonesia Gala Dinner",
     category:"Campaign Experience",
     thumbnail:"project-05.png",
     hidePlay:true
@@ -43,7 +43,7 @@ const videos = [
 
   {
     id:"RYHhRRq4vmk",
-    title:"Project 06",
+    title:"Peluncuran Tujuh Kebiasaan",
     category:"Event Production",
     thumbnail:"project-06.png",
     hidePlay:true
@@ -51,7 +51,7 @@ const videos = [
 
   {
     id:"Ysb_F_TWdBM",
-    title:"Project 07",
+    title:"Telkomsel x Prime Video Movie Screening",
     category:"Creative Direction",
     thumbnail:"project-07.png",
     hidePlay:true
@@ -59,7 +59,7 @@ const videos = [
 
   {
     id:"ztzvE9rnH9U",
-    title:"Project 08",
+    title:"Gelar Wicara Puspeka",
     category:"Event Documentation",
     thumbnail:"project-08.png",
     hidePlay:true
@@ -67,7 +67,7 @@ const videos = [
 
   {
     id:"6i2qeBiPmrM",
-    title:"Project 09",
+    title:"Mandiri Utama Finance Midyear Highlight",
     category:"Corporate Event",
     thumbnail:"project-09.png",
     hidePlay:true
@@ -75,7 +75,7 @@ const videos = [
 
     {
     id:"bmD3KTpkQu8",
-    title:"Project 10",
+    title:"Mandiri Utama Finance Meeting 2025",
     category:"Product Launch",
     thumbnail:"project-10.png",
     hidePlay:true
@@ -83,7 +83,7 @@ const videos = [
 
   {
     id:"aNVfmG6Io88",
-    title:"Project 11",
+    title:"Mitras DUDI Interview",
     category:"Entertainment Event",
     thumbnail:"project-11.png",
     hidePlay:true
@@ -91,7 +91,7 @@ const videos = [
 
   {
     id:"vpmbdMpktXI",
-    title:"Project 12",
+    title:"Andien Medley Video Clip",
     category:"Brand Experience",
     thumbnail:"project-12.png",
     hidePlay:true
@@ -99,7 +99,7 @@ const videos = [
 
   {
     id:"nSuQSeqH0iI",
-    title:"Project 13",
+    title:"Manajemen Talenta 2025",
     category:"Event Recap",
     thumbnail:"project-13.png",
     hidePlay:true
@@ -107,7 +107,7 @@ const videos = [
 
   {
     id:"4tqC6Hr1R5E",
-    title:"Project 14",
+    title:"Kick Off & Intimate Dinner",
     category:"Creative Event",
     thumbnail:"project-14.png",
     hidePlay:true
@@ -115,7 +115,7 @@ const videos = [
 
   {
     id:"CfSAYpalJAE",
-    title:"Project 15",
+    title:"Film Pendek Anti Perundungan",
     category:"Creative Event",
     thumbnail:"project-15.png",
     hidePlay:true
@@ -123,7 +123,7 @@ const videos = [
 
   {
     id:"1G8XVFR8NeQ",
-    title:"Project 16",
+    title:"Mandiri Utama Finance Touring 2023",
     category:"Creative Event",
     thumbnail:"project-16.png",
     hidePlay:true
@@ -131,7 +131,7 @@ const videos = [
 
   {
     id:"x93EqiUeD6c",
-    title:"Project 17",
+    title:"Bappenas Untukmu Indonesiaku 2021",
     category:"Creative Event",
     thumbnail:"project-17.png",
     hidePlay:true
@@ -139,7 +139,7 @@ const videos = [
 
   {
     id:"v7SNZDYfVOQ",
-    title:"Project 18",
+    title:"FISIP UI Reunion",
     category:"Creative Event",
     thumbnail:"project-18.png",
     hidePlay:true
@@ -147,7 +147,7 @@ const videos = [
 
   {
     id:"a6JZUictggw",
-    title:"Project 19",
+    title:"Pelajar Pancasila Video Clip 2023",
     category:"Creative Event",
     thumbnail:"project-19.png",
     hidePlay:true
@@ -155,7 +155,7 @@ const videos = [
 
    {
     id:"qIE1wK0Zf2o",
-    title:"Project 20",
+    title:"Praktik Baik Kemendikbudristek",
     category:"Creative Event",
     thumbnail:"project-20.png",
     hidePlay:true
@@ -163,7 +163,7 @@ const videos = [
 
   {
   id:"Qbv4WrXNDXM",
-  title:"Project 21",
+  title:"Wisuda Online Universitas Prasetiya Mulya 2020",
   category:"Creative Event",
   thumbnail:"project-21.png",
   hidePlay:true
@@ -171,7 +171,7 @@ const videos = [
 
   {
     id:"kVx6Bget3Wk",
-    title:"Project 22",
+    title:"Mandiri Utama Finance Formula One Opening",
     category:"Creative Event",
     thumbnail:"project-22.png",
     hidePlay:true
@@ -179,7 +179,7 @@ const videos = [
 
   {
     id:"Ww2o08iwjF4",
-    title:"Project 23",
+    title:"Tunas Bineka 2024",
     category:"Creative Event",
     thumbnail:"project-23.png",
     hidePlay:true
@@ -187,7 +187,7 @@ const videos = [
 
   {
     id:"EFi6plBvvSg",
-    title:"Project 24",
+    title:"Telkom Indonesia Product Video",
     category:"Creative Event",
     thumbnail:"project-24.png",
     hidePlay:true
@@ -195,7 +195,7 @@ const videos = [
 
   {
     id:"mWOWWVG1gdk",
-    title:"Project 25",
+    title:"Toyota Tsusho Indonesia Staff Gathering",
     category:"Creative Event",
     thumbnail:"project-25.png",
     hidePlay:true
@@ -203,7 +203,7 @@ const videos = [
 
   {
     id:"hsdsg711GOw",
-    title:"Project 26",
+    title:"Castrol Mission Impossible Gathering",
     category:"Creative Event",
     thumbnail:"project-26.png",
     hidePlay:true
@@ -211,7 +211,7 @@ const videos = [
 
   {
     id:"K3IL5DFYE1Y",
-    title:"Project 27",
+    title:"PUSAKA Days Exhibition",
     category:"Creative Event",
     thumbnail:"project-27.png",
     hidePlay:true
@@ -219,7 +219,7 @@ const videos = [
 
   {
     id:"iFeY5ShrP_8",
-    title:"Project 28",
+    title:"Kemendikdasmen Awarding",
     category:"Creative Event",
     thumbnail:"project-28.png",
     hidePlay:true
@@ -227,7 +227,7 @@ const videos = [
 
   {
     id:"jddCyUzLeBQ",
-    title:"Project 29",
+    title:"Mandiri Utama Finance Midyear Meeting 2024",
     category:"Creative Event",
     thumbnail:"project-29.png",
     hidePlay:true
@@ -235,7 +235,7 @@ const videos = [
 
   {
     id:"kc7d9YxAAeM",
-    title:"Project 30",
+    title:"Mandiri Utama Finance Opening Video 2025",
     category:"Creative Event",
    thumbnail:"project-30.png",
 hidePlay:true
@@ -243,7 +243,7 @@ hidePlay:true
 
 {
   id:"CEhWNUVJiB8",
-  title:"Project 31",
+  title:"Nobar NBA Final x Prime Video",
   category:"Creative Event",
   thumbnail:"project-31.png",
   hidePlay:true
@@ -251,7 +251,7 @@ hidePlay:true
 
 {
   id:"n_zRjZcywXM",
-  title:"Project 32",
+  title:"Telkomsel 3x3 Competition",
   category:"Creative Event",
   thumbnail:"project-32.png",
   hidePlay:true
@@ -259,7 +259,7 @@ hidePlay:true
 
 {
   id:"oUe9WBMy-Is",
-  title:"Project 33",
+  title:"Rukun Sama Teman Video",
   category:"Creative Event",
   thumbnail:"project-33.png",
   hidePlay:true
@@ -267,7 +267,7 @@ hidePlay:true
 
 {
   id:"cQAOSfosogE",
-  title:"Project 34",
+  title:"BCA Business Revamp Virtual Event",
   category:"Creative Event",
   thumbnail:"project-34.png",
   hidePlay:true
@@ -275,7 +275,7 @@ hidePlay:true
 
 {
   id:"E2PQuEoaRgg",
-  title:"Project 35",
+  title:"BCA Virtual Exhibition 2020",
   category:"Creative Event",
   thumbnail:"project-35.png",
   hidePlay:true
@@ -283,7 +283,7 @@ hidePlay:true
 
 {
   id:"Kr1njc5bDb8",
-  title:"Project 36",
+  title:"Mandiri Utama Finance Kick Off Meeting 2021",
   category:"Creative Event",
   thumbnail:"project-36.png",
   hidePlay:true
@@ -291,7 +291,7 @@ hidePlay:true
 
 {
   id:"E1cNRHAcHfw",
-  title:"Project 37",
+  title:"Mandiri Utama Finance Intimate Dinner",
   category:"Creative Event",
   thumbnail:"project-37.png",
   hidePlay:true
@@ -299,7 +299,7 @@ hidePlay:true
 
 {
   id:"fytjaZ4skac",
-  title:"Project 38",
+  title:"ESDM Anugerah Tata Banda Negara",
   category:"Creative Event",
   thumbnail:"project-38.png",
   hidePlay:true
@@ -307,7 +307,7 @@ hidePlay:true
 
 {
   id:"Iuh_6cuiazc",
-  title:"Project 39",
+  title:"IndiHome Study Animation",
   category:"Creative Event",
   thumbnail:"project-39.png",
   hidePlay:true
@@ -315,7 +315,7 @@ hidePlay:true
 
 {
   id:"JS_ngll75OA",
-  title:"Project 40",
+  title:"Jakarta Sneaker Day Virtual Exhibition",
   category:"Creative Event",
   thumbnail:"project-40.png",
   hidePlay:true
@@ -323,7 +323,7 @@ hidePlay:true
 
 {
   id:"B4fUzJI2VRM",
-  title:"Project 41",
+  title:"Peluncuran Lagu Rukun Sama Teman",
   category:"Creative Event",
   thumbnail:"project-41.png",
   hidePlay:true
@@ -331,7 +331,7 @@ hidePlay:true
 
 {
   id:"V1hNhzusDok",
-  title:"Project 42",
+  title:"FISIP UI Open Badminton Championship 2023",
   category:"Creative Event",
   thumbnail:"project-42.png",
   hidePlay:true
